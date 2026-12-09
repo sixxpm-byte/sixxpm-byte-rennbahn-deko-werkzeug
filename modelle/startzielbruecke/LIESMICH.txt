@@ -1,0 +1,66 @@
+START-ZIEL-BRÜCKE MIT WERBETAFEL – Traversen-Brücke über die Fahrbahn – Bausatz
+================================================================================
+Maßstäbe 1:43 (Drift-RC und Slotcar) und 1:87 (H0).
+Vorbild: Brücke aus Stahlrohr-Traversen wie bei Bühnen- und Disko-Traversen
+(Vierpunkt-Fachwerk mit Eckwürfeln) über der Start-Ziel-Geraden. Daran hängt eine
+Tafel – im Bausatz liegen zwei bei, die sich gegeneinander tauschen lassen:
+  - Start-Ziel-Tafel mit „START“ / „ZIEL“, Zielflagge und Startampel (5 x 2 Lampen)
+  - Werbetafel mit zwei Werbefeldern („RACING“ / „TEAM“)
+
+STL_1-43 / STL_1-87: alle Druckteile mit Farbe im Dateinamen (teil_Farbteil__farbe.stl).
+  Farbliste.txt   = Stückzahlen je Farbe (2 Türme, Querträger, beide Tafeln)
+  *_farbig.3mf    = alle Teile mit Farben (mehrfarbige Teile als ein Objekt)
+  Gesteckt werden alle Bauteile, auch der rote Lichtereinsatz der Startampel.
+  Farbzonen (mit AMS/MMU, einfarbig fallen sie weg): Schrift, Streifen und Rahmen
+  der Tafeln, Zielflagge und schwarzes Ampelfeld. Jede Farbzone ist ein
+  zusammenhängender Körper.
+  startzielbruecke_anleitung_1-43.pdf / _1-87.pdf = bebilderte Druck- und Aufbauanleitung
+  bilder/         = Ansichten (vorn, hinten, Werbetafel, Explosion, Detail Traverse),
+                    Druckteile und Kontrollbilder (Vorschau-Bogen, Anleitungsseiten)
+
+GRÖSSE
+  1:43: Durchfahrt 26 cm zwischen den Fußplatten (2 Carrera-GO!!!-Bahnen à 11,4 cm
+        plus Reserve), lichte Höhe 11,6 cm unter der Werbetafel / 13,3 cm unter der
+        Start-Ziel-Tafel, Höhe 17,8 cm, Breite gesamt 32,5 cm. Traverse 1,6 cm.
+        Querträger in der Mitte geteilt (Clip unter dem Mittelwürfel).
+  1:87: Durchfahrt 12,9 cm, lichte Höhe 5,7 / 6,6 cm, Höhe 8,9 cm, Breite 16,1 cm.
+        Querträger ungeteilt.
+  Tafeln: 1:43 20,8 cm breit (Start-Ziel 3,0 cm, Werbung 4,7 cm hoch),
+          1:87 10,3 cm breit (1,5 / 2,3 cm hoch).
+
+Maßstab / Texte / Farben / Optionen:
+  startzielbruecke.scad im OpenSCAD-Customizer öffnen (Maßstab 1:43 oder 1:87),
+  oder:  python3 farb_export.py startzielbruecke.scad 43 ausgabe -D 'werbung_links="MEIN"' -D 'werbung_rechts="TEAM"'
+  Optionen u. a.: Texte (text_links, text_rechts, werbung_links, werbung_rechts,
+  schrift_font), Durchfahrt (durchfahrt_mm, gilt für 1:43 – 1:87 wird umgerechnet),
+  lichte Höhe, Traversen-Querschnitt, Tafelhöhen und -breite, Zielflagge und Ampel
+  an/aus, Stecktaschen an/aus (rennbahn_taschen), Passung (spiel, einsatz_spiel),
+  alle Farben. Die Datei ist eigenständig.
+
+DAZU BRAUCHST DU
+  Nichts – kein Kleber, kein Zubehör. Clips werden mitgedruckt.
+
+DRUCK – Ausrichtung ist druckfertig, alles ohne Stützen
+  - Türme aufrecht auf der Fußplatte (Diagonalen 60°, Kopfplatte als kurze Brücke)
+  - Querträger liegt auf dem Untergurt; Obergurt mit flacher Unterseite und flache
+    Querstreben als kurze Brücken (höchstens ca. 16 mm)
+  - Tafeln flach mit der Vorderseite nach unten (Ampelkasten oben),
+    Lichtereinsatz mit der Platte nach unten
+  - Feine Rohre (1,6 / 1,2 mm): Schichthöhe 0,12–0,16 mm, langsame Außenwand,
+    volle Kühlung
+  Slicing-Probe (PrusaSlicer, 0,4 mm Düse, 0,16 mm Schicht): 1:43 und 1:87 je
+  0 Hinweise.
+  Druckzeit bei 100 % Füllung für den ganzen Bausatz (2 Türme, beide Tafeln):
+  1:43 ca. 11 h, 1:87 ca. 3,3 h. Mit 15 % Füllung deutlich weniger.
+
+MONTAGE
+  1. (nur 1:43) Beide Hälften des Querträgers mit den Mittelwürfeln aneinanderlegen,
+     Clip von unten in die Tasche drücken.
+  2. Lichtereinsatz von hinten in den Ampelkasten der Start-Ziel-Tafel drücken, bis
+     die Lampen vorn in den Löchern sitzen.
+  3. Türme links und rechts der Fahrbahn aufstellen (Fußplatten außen bündig mit der
+     Durchfahrt), Querträger mit den Eckwürfeln auf die Zapfen der Türme setzen.
+  4. Tafel mit der Schrift zur anfahrenden Seite von unten in die beiden Schellen am
+     vorderen Untergurt schieben. Zum Wechseln nach unten abziehen.
+  Die Fußplatten haben Schwalbenschwanz-Taschen für die Clips des
+  Rennbahn-Deko-Sets (Leitplanken, Zäune usw.).

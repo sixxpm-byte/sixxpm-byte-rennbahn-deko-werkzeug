@@ -1,0 +1,27 @@
+# alle Paare (Start-Ziel- und Werbetafel sind Alternativen, werden nicht gegeneinander geprüft)
+turm0 turm1
+turm0 traverse0
+turm0 traverse1
+turm0 clip
+turm0 tafel_start
+turm0 lichter
+turm0 tafel_werbung
+turm1 traverse0
+turm1 traverse1
+turm1 clip
+turm1 tafel_start
+turm1 lichter
+turm1 tafel_werbung
+traverse0 traverse1
+traverse0 clip
+traverse0 tafel_start
+traverse0 lichter
+traverse0 tafel_werbung
+traverse1 clip
+traverse1 tafel_start
+traverse1 lichter
+traverse1 tafel_werbung
+clip tafel_start
+clip lichter
+clip tafel_werbung
+tafel_start lichter

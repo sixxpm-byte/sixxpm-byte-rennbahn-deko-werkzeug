@@ -1,0 +1,71 @@
+TITEL
+Start-Ziel-Brücke für Carrera GO!!! & Sturmkind DR!FT 1:43/1:87 – Traversen-Brücke mit Startampel und Werbetafel / Start-finish truss gantry with start lights and banner
+
+KURZBESCHREIBUNG
+Start-Ziel-Brücke aus Stahlrohr-Traversen mit zwei tauschbaren Tafeln – Start-Ziel mit Startampel oder Werbung – als druckbarer Steck-Bausatz mit Bauanleitung in 1:43 und 1:87, für Rennbahn und Modelleisenbahn.
+Start-finish gantry made of steel truss with two interchangeable signs – start/finish with start lights or advertising – as a printable plug-together kit with building instructions in 1:43 and 1:87, for race tracks and model railway layouts.
+
+BESCHREIBUNG
+Der Höhepunkt jeder Start-Ziel-Geraden: eine offene Traversen-Brücke wie aus dem Bühnen- und Veranstaltungsbau, die zwei Carrera-GO!!!-Bahnen überspannt. Passend für Carrera GO!!!, Carrera Hybrid, Sturmkind DR!FT und Slotcar in 1:43 sowie für die Modelleisenbahn und Car-Systeme in 1:87 (H0). Du bekommst einen 3D-druckbaren Bausatz zum Stecken – mit bebilderter Druck- und Bauanleitung als PDF, Farblisten und LIESMICH – kein fertiges Modell.
+
+Ausstattung
+• Zwei Traversentürme und ein Querträger als Vierpunkt-Fachwerk aus feinen Rohren, mit Eckwürfeln und Fußplatten – offen und filigran wie beim Vorbild
+• Zwei Tafeln im Bausatz, gegeneinander tauschbar: Start-Ziel-Tafel mit „START“ und „ZIEL“, Zielflagge und Startampel (5 × 2 rote Lampen) oder Werbetafel mit zwei Werbefeldern
+• Tafeln vorne und hinten gestaltet; die Tafel steckt mit zwei Zungen in Schellen am Untergurt
+• Mehrfarbig in einem Druck (AMS/MMU): Schrift, Streifen, Zielflagge und Ampelfeld als Farbzonen, der rote Lichtereinsatz wird gesteckt
+• Steck-Bausatz ohne Kleber: Rechteckzapfen in den Türmen, Clip im Querträger (1:43)
+• Fußplatten mit Schwalbenschwanz-Taschen für die Clips der Rennbahn-Deko-Reihe
+• Alle Teile stützfrei druckbar
+
+Größe
+• 1:43: Durchfahrt 26 cm (zwei Carrera-GO!!!-Bahnen à 11,4 cm plus Reserve), lichte Höhe 11,6–13,3 cm, Höhe 17,8 cm, Breite 32,5 cm
+• 1:87: Durchfahrt 12,9 cm, lichte Höhe 5,7–6,6 cm, Höhe 8,9 cm, Breite 16,1 cm
+
+Lieferumfang: STL- und mehrfarbige 3MF-Dateien für 1:43 und 1:87, Farblisten, LIESMICH, Bilder und zwei bebilderte PDF-Anleitungen (Druck und Aufbau). Die OpenSCAD-Quelldatei ist nicht enthalten.
+
+Hinweis / Disclaimer: Carrera, Carrera GO!!!, Carrera Hybrid und Sturmkind DR!FT sind Marken ihrer jeweiligen Inhaber. Dieses Modell ist unabhängiges Deko-Zubehör und steht in keiner Verbindung zu den Markeninhabern; die Namen beschreiben nur den passenden Maßstab und Einsatzzweck. Das Modell ist eine freie Nachbildung einer Start-Ziel-Brücke und kein lizenziertes Produkt eines Herstellers. Kein Spielzeug – enthält Kleinteile, nicht für Kinder unter 3 Jahren. Lizenz: nur für den privaten Gebrauch; Weiterverkauf oder Weitergabe der Dateien sowie Verkauf gedruckter Teile ist nicht gestattet.
+
+--- English ---
+The highlight of every start-finish straight: an open truss gantry as used in stage and event construction, spanning two Carrera GO!!! tracks. Suitable for Carrera GO!!!, Carrera Hybrid, Sturmkind DR!FT and slot cars in 1:43 as well as model railway layouts and car systems in 1:87 (H0). You get a 3D printable plug-together kit – with illustrated printing and building instructions as PDF, colour lists and readme – not a finished model.
+
+Features
+• Two truss towers and a cross beam as four-point truss made of fine tubes, with corner blocks and base plates – open and delicate like the real thing
+• Two interchangeable signs in the kit: start/finish sign with "START" and "ZIEL", chequered flag and start lights (5 × 2 red lamps), or an advertising sign with two fields
+• Signs decorated on front and back; the sign plugs into two clamps on the bottom chord with two tongues
+• Multicolour in one print (AMS/MMU): lettering, stripes, chequered flag and light panel as colour zones, the red light insert plugs in
+• Glue-free plug kit: rectangular pegs in the towers, clip in the cross beam (1:43)
+• Base plates with dovetail pockets for the clips of the race track decoration series
+• All parts print without supports
+
+Size
+• 1:43: clearance width 26 cm (two Carrera GO!!! tracks of 11.4 cm plus reserve), clearance height 11.6–13.3 cm, height 17.8 cm, width 32.5 cm
+• 1:87: clearance width 12.9 cm, clearance height 5.7–6.6 cm, height 8.9 cm, width 16.1 cm
+
+Included: STL and multicolour 3MF files for 1:43 and 1:87, colour lists, readme, pictures and two illustrated PDF instructions (printing and assembly). The OpenSCAD source file is not included.
+
+Disclaimer: Carrera, Carrera GO!!!, Carrera Hybrid and Sturmkind DR!FT are trademarks of their respective owners. This model is independent decoration and has no connection to the trademark owners; the names only describe the matching scale and purpose. It is a free replica of a start-finish gantry, not a licensed product of any manufacturer. Not a toy – contains small parts, not for children under 3. Licence: private use only; reselling or sharing the files and selling printed parts is not permitted.
+
+DRUCKANWEISUNG
+• Drucker: FDM mit 0,4-mm-Düse und mindestens 220 × 220 mm Druckbett; PLA oder PETG
+• Türme und Querträger: feine Rohre (1,6 / 1,2 mm) – Schichthöhe 0,12–0,16 mm, langsame Außenwand (25–30 mm/s), volle Kühlung; Tafeln 0,16–0,2 mm
+• Füllung 15 %, 3 Wandlinien, Brücken-Einstellungen des Slicers aktiv lassen
+• Alle Teile genau so drucken, wie sie in den Dateien liegen: Türme aufrecht, Querträger auf dem Untergurt liegend, Tafeln mit der Vorderseite nach unten, Lichtereinsatz mit der Platte nach unten
+• Keine Stützen nötig – alle Teile drucken stützfrei (Slicing-Probe ohne Hinweise)
+• Mehrfarbig: mit AMS/MMU aus der 3MF drucken; Schrift, Streifen, Zielflagge und Ampelfeld sind Farbzonen und fallen einfarbig weg, der Lichtereinsatz wird gesteckt
+• 1:43: der Querträger ist in der Mitte geteilt – die Hälften mit dem beiliegenden Clip verbinden; 1:87: ungeteilt
+• Passung: das Spiel ist eingerechnet (Tafelzungen und Lichtereinsatz 0,05 mm, Zapfen und Clips 0,15 mm); sitzt etwas zu stramm, Zunge bzw. Einsatz leicht nachschleifen
+• Druckzeit (Slicer-Schätzung bei 100 % Füllung, ganzer Bausatz mit beiden Tafeln): ca. 11 h für 1:43, ca. 3,3 h für 1:87 – mit 15 % Füllung deutlich weniger
+
+--- English ---
+• Printer: FDM with 0.4 mm nozzle and a print bed of at least 220 × 220 mm; PLA or PETG
+• Towers and cross beam: fine tubes (1.6 / 1.2 mm) – layer height 0.12–0.16 mm, slow outer wall (25–30 mm/s), full cooling; signs 0.16–0.2 mm
+• 15 % infill, 3 perimeters, keep the slicer's bridging settings enabled
+• Print every part exactly as oriented in the files: towers upright, cross beam lying on its bottom chord, signs face down, light insert plate down
+• No supports needed – all parts print without supports (slicing test without warnings)
+• Multicolour: print from the 3MF with AMS/MMU; lettering, stripes, chequered flag and light panel are colour zones and are omitted in single colour, the light insert plugs in
+• 1:43: the cross beam is split in the middle – join the halves with the included clip; 1:87: one piece
+• Fit: clearances are built in (sign tongues and light insert 0.05 mm, pegs and clips 0.15 mm); if something is too tight, sand the tongue or insert lightly
+• Print time (slicer estimate at 100 % infill, complete kit with both signs): approx. 11 h for 1:43, approx. 3.3 h for 1:87 – much less with 15 % infill
+
+TAGS
+StartZiel,Startampel,Traverse,Bruecke,Werbetafel,Zielflagge,Rennbahn,Rennbahndeko,Carrera,CarreraGO,CarreraHybrid,Sturmkind,SturmkindDRIFT,Slotcar,Modelleisenbahn,Bausatz,H0,Massstab143,3DDruck,Mehrfarbig
