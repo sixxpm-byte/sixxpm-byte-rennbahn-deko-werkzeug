@@ -1,0 +1,65 @@
+BOXENGARAGE (RACE GARAGE) – modulare Boxenreihe mit Rolltoren – Bausatz
+=======================================================================
+Maßstäbe 1:43 (Drift-RC und Slotcar) und 1:87 (H0).
+Vorbild: Boxengebäude an der Boxengasse – Box an Box, mit Rolltoren, Fassade mit
+Teamname und Boxnummer, Fensterband im Obergeschoss, Dachgeländer und Werkstatt-
+Zubehör. Die Reihe wächst Box für Box: hier 3 Boxen, beliebig erweiterbar.
+
+STL_1-43 / STL_1-87: alle Druckteile mit Farbe im Dateinamen (teil_Farbteil__farbe.stl).
+  Farbliste.txt   = Stückzahlen je Farbe (für 3 Boxen)
+  *_farbig.3mf    = alle Teile mit Farben (mehrfarbige Teile als ein Objekt)
+  Farbzonen (mit AMS/MMU, einfarbig fallen sie weg): Bodenmarkierung, Schrift mit
+  Rahmen und Fenster der Torblenden. Jede Farbzone ist ein zusammenhängender Körper.
+  boxengarage_anleitung_1-43.pdf / _1-87.pdf = bebilderte Druck- und Aufbauanleitung
+  bilder/         = Ansichten (vorn, hinten, Explosion, Detail Tor/Blende),
+                    Druckteile und Kontrollbilder (Vorschau-Bogen, Anleitungsseiten)
+
+TEILE (für 3 Boxen)
+  3 x Bodenplatte (mit Markierung)      3 x Rückwand (Tür, Fenster)
+  3 x Rolltor                           3 x Torblende (Box 1, 2, 3 – Teamname, Nummer)
+  3 x Dach                              3 x Dachgeländer
+  2 x Trennwand                         1 x Endwand links, 1 x Endwand rechts
+  1 x Zubehör (2 Werkzeugwagen, Werkbank mit Lochwand, 2 Reifenstapel, Wagenheber,
+      4 Unterstellböcke, Tankanlage, 2 Ölfässer, 2 Feuerlöscher, Datenstation)
+  Clips (Bodenplatten-Fugen)
+
+GRÖSSE
+  1:43: je Box 12,8 cm breit, 17,4 cm tief (mit Vorplatz), 18,3 cm hoch;
+        3 Boxen = 39 cm breit.
+  1:87: je Box 6,3 cm breit, 8,6 cm tief, 9,2 cm hoch; 3 Boxen = 19,3 cm breit.
+
+Maßstab / Texte / Anzahl / Farben:
+  boxengarage.scad im OpenSCAD-Customizer öffnen (Maßstab 1:43 oder 1:87),
+  oder:  python3 farb_export.py boxengarage.scad 43 ausgabe -D anzahl_boxen=5 -D 'team_text="SPEED"'
+  Optionen u. a.: anzahl_boxen, team_text, box_nummer (erste Nummer), Fenster,
+  Dachgeländer, Bodenmarkierung, versenkbares Tor, Zubehör-Stückzahlen, Stecktasche
+  vorn (rennbahn_taschen), Passung (spiel, tor_klemmung), alle Farben.
+  Die Datei ist eigenständig.
+
+DAZU BRAUCHST DU
+  Nichts – kein Kleber, kein Zubehör. Clips werden mitgedruckt.
+
+DRUCK – Ausrichtung ist druckfertig, alles ohne Stützen
+  - Bodenplatten flach (Markierung oben), Wände liegend, Endwände mit der
+    Außenseite nach unten, Rückwand, Torblenden und Rolltore flach,
+    Dach kopfüber, Geländer flach, Zubehör aufrecht
+  - Zubehör: Unterseiten mit 45°-Fasen, Reifen mit Fasen gestapelt
+  - Schichthöhe 0,16–0,2 mm, Füllung 15 %
+  Slicing-Probe (PrusaSlicer, 0,4 mm Düse, 0,16 mm Schicht): 1:43 und 1:87 je
+  0 Hinweise.
+  Druckzeit (Slicer-Schätzung bei 100 % Füllung, 3 Boxen): 1:43 ca. 140 h,
+  1:87 ca. 29 h. Die Wände sind dick – mit 15 % Füllung deutlich weniger.
+
+MONTAGE
+  1. Bodenplatten nebeneinanderlegen, umdrehen und an jeder Fuge Clips von unten
+     in die Taschen drücken.
+  2. Endwände außen in die Nuten stellen, Trennwände genau auf die Plattenfugen.
+  3. Rückwände von oben in die hinteren Nuten der Wände schieben.
+  4. Rolltore von oben in die mittleren Nuten schieben.
+  5. Torblenden (Box 1, 2, 3 …) in die vorderen Nuten schieben.
+  6. Dachplatten auflegen – sie halten alle Wände zusammen.
+  7. Geländer in die Löcher am vorderen Dachrand stecken, Zubehör in die Boxen.
+  Die Rolltore gleiten nach oben ganz hinter die Blende und bleiben durch zwei
+  Federzungen in jeder Höhe stehen.
+  Die Bodenplatten haben vorn eine Schwalbenschwanz-Tasche für die Clips des
+  Rennbahn-Deko-Sets (Boxenmauer, Barrieren).

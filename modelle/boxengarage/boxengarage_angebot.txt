@@ -1,0 +1,75 @@
+TITEL
+Boxengarage modular für Carrera GO!!! & Sturmkind DR!FT 1:43/1:87 – Race Garage mit Rolltoren / Modular pit garage with roller doors
+
+KURZBESCHREIBUNG
+Modulare Boxengarage mit beweglichen Rolltoren, Teamname, Boxnummern und Werkstatt-Zubehör – als druckbarer Steck-Bausatz mit Bauanleitung in 1:43 und 1:87, für Rennbahn und Modelleisenbahn. Box für Box erweiterbar.
+Modular pit garage with moving roller doors, team name, box numbers and workshop accessories – as a printable plug-together kit with building instructions in 1:43 and 1:87, for race tracks and model railway layouts. Expandable box by box.
+
+BESCHREIBUNG
+Jede Boxengasse braucht ihre Garagen: Diese Boxenreihe wächst mit deiner Strecke – drei Boxen im Bausatz, beliebig erweiterbar. Passend für Carrera GO!!!, Carrera Hybrid, Sturmkind DR!FT und Slotcar in 1:43 sowie für die Modelleisenbahn in 1:87 (H0). Du bekommst einen 3D-druckbaren Bausatz zum Stecken – mit bebilderter Druck- und Bauanleitung als PDF, Farblisten und LIESMICH – kein fertiges Modell.
+
+Ausstattung
+• Rolltore zum Hochschieben: Sie verschwinden ganz hinter der Fassade und bleiben durch Federzungen in jeder Höhe stehen
+• Fassade je Box mit Teamname „RACING“ und eigener Boxnummer (1, 2, 3), darüber ein Fensterband
+• Rückwand mit Tür und Fenstern, Endwände mit Fenstern und Attika, Dach mit Geländer
+• Bodenplatten mit gelber Markierung und Vorplatz
+• Werkstatt-Zubehör: 2 Werkzeugwagen, Werkbank mit Lochwand, 2 Reifenstapel, Wagenheber, 4 Unterstellböcke, Tankanlage, 2 Ölfässer, 2 Feuerlöscher, Datenstation
+• Mehrfarbig in einem Druck (AMS/MMU): Bodenmarkierung, Schrift und Fenster als Farbzonen
+• Steck-Bausatz ohne Kleber: Wände stehen in Nuten, das Dach hält alles zusammen, Bodenplatten mit Clips verbunden
+• Erweiterbar: jede weitere Box mit Bodenplatte, Rückwand, Rolltor, Fassade, Dach, Geländer und einer Trennwand
+• Bodenplatten mit Schwalbenschwanz-Tasche für die Clips der Rennbahn-Deko-Reihe (Boxenmauer, Barrieren)
+• Alle Teile stützfrei druckbar
+
+Größe
+• 1:43: je Box 12,8 × 17,4 cm, Höhe 18,3 cm – drei Boxen 39 cm breit
+• 1:87: je Box 6,3 × 8,6 cm, Höhe 9,2 cm – drei Boxen 19,3 cm breit
+
+Lieferumfang: STL- und mehrfarbige 3MF-Dateien für 1:43 und 1:87 (3 Boxen), Farblisten, LIESMICH, Bilder und zwei bebilderte PDF-Anleitungen (Druck und Aufbau). Die OpenSCAD-Quelldatei ist nicht enthalten.
+
+Hinweis / Disclaimer: Carrera, Carrera GO!!!, Carrera Hybrid und Sturmkind DR!FT sind Marken ihrer jeweiligen Inhaber. Dieses Modell ist unabhängiges Deko-Zubehör und steht in keiner Verbindung zu den Markeninhabern; die Namen beschreiben nur den passenden Maßstab und Einsatzzweck. Das Modell ist eine freie Nachbildung einer Boxengarage und kein lizenziertes Produkt eines Herstellers. Kein Spielzeug – enthält Kleinteile, nicht für Kinder unter 3 Jahren. Lizenz: nur für den privaten Gebrauch; Weiterverkauf oder Weitergabe der Dateien sowie Verkauf gedruckter Teile ist nicht gestattet.
+
+--- English ---
+Every pit lane needs its garages: this row of pit boxes grows with your track – three boxes in the kit, expandable at will. Suitable for Carrera GO!!!, Carrera Hybrid, Sturmkind DR!FT and slot cars in 1:43 as well as model railway layouts in 1:87 (H0). You get a 3D printable plug-together kit – with illustrated printing and building instructions as PDF, colour lists and readme – not a finished model.
+
+Features
+• Roller doors that slide up: they disappear completely behind the facade and stay at any height thanks to spring tongues
+• Facade for each box with team name "RACING" and its own box number (1, 2, 3), with a band of windows above
+• Back wall with door and windows, end walls with windows and parapet, roof with railing
+• Floor plates with yellow markings and apron
+• Workshop accessories: 2 tool trolleys, workbench with pegboard, 2 tyre stacks, trolley jack, 4 axle stands, fuel station, 2 oil drums, 2 fire extinguishers, data station
+• Multicolour in one print (AMS/MMU): floor markings, lettering and windows as colour zones
+• Glue-free plug kit: walls stand in grooves, the roof holds everything together, floor plates joined with clips
+• Expandable: each additional box needs a floor plate, back wall, roller door, facade, roof, railing and one partition wall
+• Floor plates with dovetail pocket for the clips of the race track decoration series (pit wall, barriers)
+• All parts print without supports
+
+Size
+• 1:43: each box 12.8 × 17.4 cm, height 18.3 cm – three boxes 39 cm wide
+• 1:87: each box 6.3 × 8.6 cm, height 9.2 cm – three boxes 19.3 cm wide
+
+Included: STL and multicolour 3MF files for 1:43 and 1:87 (3 boxes), colour lists, readme, pictures and two illustrated PDF instructions (printing and assembly). The OpenSCAD source file is not included.
+
+Disclaimer: Carrera, Carrera GO!!!, Carrera Hybrid and Sturmkind DR!FT are trademarks of their respective owners. This model is independent decoration and has no connection to the trademark owners; the names only describe the matching scale and purpose. It is a free replica of a pit garage, not a licensed product of any manufacturer. Not a toy – contains small parts, not for children under 3. Licence: private use only; reselling or sharing the files and selling printed parts is not permitted.
+
+DRUCKANWEISUNG
+• Drucker: FDM mit 0,4-mm-Düse und mindestens 220 × 220 mm Druckbett; PLA oder PETG
+• Schichthöhe 0,16–0,2 mm, Füllung 15 %, 3 Wandlinien
+• Alle Teile genau so drucken, wie sie in den Dateien liegen: Bodenplatten flach (Markierung oben), Wände liegend, Endwände mit der Außenseite nach unten, Rückwand, Torblenden und Rolltore flach, Dach kopfüber, Geländer flach, Zubehör aufrecht
+• Keine Stützen nötig – alle Teile drucken stützfrei (Slicing-Probe ohne Hinweise)
+• Mehrfarbig: mit AMS/MMU aus der 3MF drucken; Bodenmarkierung, Schrift und Fenster sind Farbzonen und fallen einfarbig weg
+• Keine Teilung nötig – jedes Teil passt aufs Druckbett; Clips für die Bodenplatten-Fugen liegen bei
+• Passung: das Spiel ist eingerechnet (Nuten und Clips 0,15 mm); die Federzungen der Rolltore klemmen leicht in der Wandnut – läuft ein Tor zu stramm, die Nocken leicht nachschleifen
+• Druckzeit (Slicer-Schätzung bei 100 % Füllung, 3 Boxen): ca. 140 h für 1:43, ca. 29 h für 1:87 – mit 15 % Füllung deutlich weniger
+
+--- English ---
+• Printer: FDM with 0.4 mm nozzle and a print bed of at least 220 × 220 mm; PLA or PETG
+• Layer height 0.16–0.2 mm, 15 % infill, 3 perimeters
+• Print every part exactly as oriented in the files: floor plates flat (markings up), walls lying down, end walls outer side down, back wall, facades and roller doors flat, roof upside down, railing flat, accessories upright
+• No supports needed – all parts print without supports (slicing test without warnings)
+• Multicolour: print from the 3MF with AMS/MMU; floor markings, lettering and windows are colour zones and are omitted in single colour
+• No splitting needed – every part fits on the print bed; clips for the floor plate joints are included
+• Fit: clearances are built in (grooves and clips 0.15 mm); the spring tongues of the roller doors clamp lightly in the wall groove – if a door runs too tight, sand the nubs lightly
+• Print time (slicer estimate at 100 % infill, 3 boxes): approx. 140 h for 1:43, approx. 29 h for 1:87 – much less with 15 % infill
+
+TAGS
+Boxengarage,Garage,Boxengasse,PitGarage,Rolltor,Werkstatt,Rennbahn,Rennbahndeko,Carrera,CarreraGO,CarreraHybrid,Sturmkind,SturmkindDRIFT,Slotcar,Modelleisenbahn,Bausatz,H0,Massstab143,3DDruck,Mehrfarbig
