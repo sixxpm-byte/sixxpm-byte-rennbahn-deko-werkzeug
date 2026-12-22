@@ -1,0 +1,72 @@
+WEIHNACHTS-BOOK-NOOK – beleuchtete Weihnachtsgasse fürs Bücherregal – Steck-Bausatz
+===================================================================================
+Maßstäbe 1:43 (große Fenster, empfohlen) und 1:87 (H0, fünf Stockwerke, sehr fein).
+Außenmaß in beiden Maßstäben 100 × 170 × 205 mm (B × T × H), Gasse vorne 69 mm,
+hinten 53 mm breit (die Gasse wird nach hinten enger – Tiefenwirkung).
+
+STL_1-43 / STL_1-87: alle Druckteile mit Farbe im Dateinamen (teil_Farbteil__farbe.stl).
+  Farbliste.txt   = Stückzahlen je Farbe (gleiche Stücke sind zusammengefasst)
+  *_farbig.3mf    = alle Teile mit Farben (mehrfarbige Teile als ein Objekt)
+  weihnachts_booknook_anleitung_1-43.pdf / _1-87.pdf = bebilderte Druck- und Aufbauanleitung
+bilder/: Produktbilder (Aufbau, Detail, Varianten, Explosion, hinten, Druckteile)
+  und Kontrollbilder (Vorschau, Anleitung).
+
+INHALT
+  Gehäuse: Boden mit Pflaster und Schnee, 2 Seitenwände mit Sternenhimmel,
+  Rückwand, Deckel, Frontrahmen mit Schriftzug „Weihnachtsgasse“, Tannen-
+  girlande, roten und weißen Kugeln und Schneekante.
+  Gasse: 5 Häuser (Fachwerk, Stufen-, Spitz- und Barockgiebel) mit Läden
+  BÄCKEREI, KERZEN, SPIELWAREN, BÜCHER, Markisen, Fensterläden, Schnee und
+  Giebellichtern; Kulisse mit Kirche, Mond und Sternen; 2 Lichter-Girlanden,
+  5 Türkränze, Weihnachtsbaum, Glühweinstand mit Dach, Schneemann, Geschenke,
+  2 Laternen.
+
+LICHT
+  Nicht enthalten: eine Draht-Lichterkette mit USB oder Batterie (warmweiß,
+  2–3 m, 20–30 LEDs). Sie liegt im 9-mm-Spalt hinter den Fassaden und hinter
+  der Kulisse; der Stecker geht unten durch die Kabelöffnung der Rückwand
+  (15 × 8 mm, passt für USB-A). Nur Lichterketten mit Kleinspannung verwenden.
+  Fenster, Rundfenster, Giebellichter, Kirchenfenster, Mond und Sterne sind
+  0,6 mm dick und leuchten durch – dafür das Licht-Filament transluzent wählen
+  (Gelb oder Natur).
+
+DRUCK – Ausrichtung ist druckfertig, KEINE Stützen
+  - Häuser, Kulisse, Seitenwände, Rückwand und Rahmen flach, Schauseite oben;
+    das Fensterglas bildet die ersten Schichten (Farbteil B)
+  - Boden mit Pflaster oben, Deckel mit der Oberseite unten
+  - Laternen liegen auf der Rückseite (Fuß unten), Girlanden und Kränze flach
+  - Baum, Stand, Standdach, Schneemann und Geschenke stehen aufrecht
+  Höchstens 4 Farben je Teil (AMS/MMU oder Werkzeugwechsler, aus der 3MF).
+  Slicing-Probe (PrusaSlicer, 0,4 mm Düse): kein Teil braucht Stützen. Die
+  Probe meldet SCHRÄG bei Baum, Schneemann und Standdach: das sind die Grenz-
+  flächen der aufgelegten Farbteile (Schnee, Hut, Dachfirst), keine freien
+  Überhänge. Am vereinigten Teil bleiben nur knapp 3 mm² unter der
+  Karottennase des Schneemanns – druckt ohne Stütze.
+  Druckzeit bei 100 % Füllung ca. 68 h (beide Maßstäbe), mit 15 % Füllung
+  deutlich weniger; die großen Platten (Seitenwände, Boden, Rückwand) machen
+  den größten Teil aus.
+
+MONTAGE (Kurzfassung, Bilder in der Anleitung)
+  1. Häuser mit den Löchern der Rückseite auf die Stifte der Seitenwände
+     drücken (Haus 1 vorne).
+  2. Seitenwände mit Häusern in die Schlitze des Bodens stecken.
+  3. Kulisse auf die Stifte der Rückwand, Rückwand von hinten aufschieben.
+  4. Lichterkette in die Spalte legen, Kabel unten hinten herausführen.
+  5. Zubehör auf die Zapfen im Pflaster, Laternen in die Bodenlöcher,
+     Kränze in die Haustüren, Girlanden zwischen die Konsolen schieben.
+  6. Frontrahmen vorne aufstecken, Deckel auflegen.
+  Alles ist gesteckt, kleben ist nicht nötig.
+
+PASSUNG
+  Zu fest oder zu locker? In weihnachts_booknook.scad „spiel“ ändern
+  (Standard 0,15 mm je Seite) und nur das betroffene Teil neu drucken.
+
+ANDERE VARIANTEN (OpenSCAD-Customizer, Datei ist eigenständig)
+  Maßstab 1:43 oder 1:87, Gehäuse 80–160 × 120–210 × 140–210 mm, Lichtspalt,
+  Verjüngung der Gasse, Rahmentext und Schrift, Rahmenform (Rund-, Spitzbogen,
+  Rechteck), Rahmendeko (Tanne, Zuckerstange, schlicht), Kulisse (Kirche,
+  Tannenwald, Spiegel), Himmel (Mond, Weihnachtsstern), 1–3 Häuser je Seite
+  mit Form, Ladenschild und Farben, Zufallszahl für neue Gassen, Girlanden
+  (Lampen, Sterne, Tanne), Zubehör an/aus und verschiebbar (die Konsole warnt
+  bei Zusammenstößen), alle Farben.
+  Export:  python3 farb_export.py weihnachts_booknook.scad 43 ausgabe -D 'name_text="Familie Muster"'

@@ -1,0 +1,73 @@
+TITEL
+Weihnachts-Book-Nook 1:43/1:87 – beleuchtete Weihnachtsgasse fürs Bücherregal / Christmas book nook kit
+
+KURZBESCHREIBUNG
+Beleuchtete Weihnachtsgasse zwischen deinen Büchern: druckbarer Steck-Bausatz mit Bauanleitung, mit Fachwerkhäusern, Glühweinstand, Weihnachtsbaum und Kirche – mehrfarbig in 1:43 und in 1:87 (H0, der Maßstab der Modelleisenbahn), ganz ohne Stützen und ohne Kleber.
+An illuminated Christmas lane between your books: a printable plug-together kit with building instructions, with half-timbered houses, mulled-wine stall, Christmas tree and church – multicolour in 1:43 and 1:87 (H0, the model railway scale), no supports and no glue.
+
+BESCHREIBUNG
+Ein Blick in eine verschneite Altstadtgasse am Heiligabend – mitten im Bücherregal. Dieser Book Nook ist ein 3D-druckbarer Bausatz zum Stecken mit bebilderter Druck- und Bauanleitung als PDF, Farblisten und LIESMICH – kein fertiges Modell. Er passt in 1:43 auch zur Rennbahn-Deko und in 1:87 (H0) zur Modelleisenbahn.
+
+Ausstattung
+• Gehäuse 100 × 170 × 205 mm, steht wie ein dickes Buch im Regal
+• Fünf verschiedene Häuser: Fachwerk, Stufengiebel, Spitzgiebel und Barockgiebel, mit Läden (Bäckerei, Kerzen, Spielwaren, Bücher), Markisen, Fensterläden und Schnee auf Giebeln und Fensterbänken
+• Die Gasse wird nach hinten enger – so wirkt sie viel tiefer, als sie ist
+• Kulisse mit Kirche, Mond und Sternenhimmel, Sterne auch an den Seitenwänden
+• Glühweinstand mit Dach, Weihnachtsbaum mit Schnee, Kugeln und Stern, Schneemann, Geschenke, zwei Laternen, Lichter-Girlanden und Türkränze
+• Frontrahmen mit Schriftzug „Weihnachtsgasse“, Tannengirlande mit Kugeln und Schneekante
+• Licht: Hinter den Fassaden liegt Platz für eine USB-Draht-Lichterkette (nicht enthalten). Fenster, Giebellichter, Kirchenfenster, Mond und Sterne leuchten durch
+• Alles gesteckt, kein Kleber, keine Stützen; höchstens 4 Farben je Teil
+
+Größe
+• 1:43 und 1:87: außen 100 × 170 × 205 mm, Gasse 69 mm (vorne) bis 53 mm (hinten) breit
+• 1:43: Häuser mit Erdgeschoss, einem Obergeschoss und Giebel – große, gut druckbare Fenster
+• 1:87: Häuser mit fünf Geschossen und Giebel – sehr fein, Laternen und Figuren entsprechend klein
+
+Lieferumfang: STL- und mehrfarbige 3MF-Dateien für 1:43 und 1:87, Farblisten, LIESMICH und zwei bebilderte PDF-Anleitungen (Druck und Aufbau). Die OpenSCAD-Quelldatei ist nicht enthalten. Die Lichterkette ist nicht enthalten.
+
+Hinweis / Disclaimer: Freie, eigene Gestaltung; es werden keine geschützten Figuren, Motive oder Marken nachgebildet. Genannte Produktbezeichnungen und Marken gehören ihren Inhabern; es besteht keine Verbindung zu Herstellern von Book Nooks, Lichterketten oder Modellbahnzubehör. Kein Spielzeug – enthält Kleinteile, nicht für Kinder unter 3 Jahren. Nur Lichterketten mit Kleinspannung (USB oder Batterie) verwenden und nicht unbeaufsichtigt leuchten lassen. Lizenz: nur für den privaten Gebrauch; Weiterverkauf oder Weitergabe der Dateien sowie Verkauf gedruckter Teile ist nicht gestattet.
+
+--- English ---
+A glimpse into a snowy old-town lane on Christmas Eve – right in your bookshelf. This book nook is a 3D printable plug-together kit with illustrated printing and building instructions as PDF, colour lists and readme – not a finished model. In 1:43 it also matches race track scenery, in 1:87 (H0) a model railway.
+
+Features
+• Case 100 × 170 × 205 mm, stands on the shelf like a thick book
+• Five different houses: half-timbered, stepped gable, pointed gable and baroque gable, with shops (bakery, candles, toys, books), awnings, shutters and snow on gables and window sills
+• The lane narrows towards the back – it looks much deeper than it is
+• Backdrop with church, moon and starry sky, stars on the side walls too
+• Mulled-wine stall with roof, snowy Christmas tree with baubles and star, snowman, presents, two lanterns, light garlands and door wreaths
+• Front frame with the lettering "Weihnachtsgasse", fir garland with baubles and snow edge
+• Light: behind the façades there is room for a USB wire fairy light (not included). Windows, gable lights, church windows, moon and stars shine through
+• Everything plugs together, no glue, no supports; at most 4 colours per part
+
+Size
+• 1:43 and 1:87: outside 100 × 170 × 205 mm, lane 69 mm (front) to 53 mm (back) wide
+• 1:43: houses with ground floor, one upper floor and gable – large, easy-to-print windows
+• 1:87: houses with five storeys and gable – very fine, lanterns and figures accordingly small
+
+Included: STL and multicolour 3MF files for 1:43 and 1:87, colour lists, readme and two illustrated PDF instructions (printing and assembly). The OpenSCAD source file is not included. The fairy light is not included.
+
+Disclaimer: free, original design; no protected characters, motifs or trademarks are reproduced. Product names and trademarks mentioned belong to their owners; there is no connection to makers of book nooks, fairy lights or model railway accessories. Not a toy – contains small parts, not for children under 3. Only use low-voltage fairy lights (USB or battery) and do not leave them on unattended. Licence: private use only; reselling or sharing the files and selling printed parts is not permitted.
+
+DRUCKANWEISUNG
+• Drucker: FDM mit 0,4-mm-Düse und mindestens 220 × 220 mm Druckbett; PLA oder PETG
+• Schichthöhe 0,16–0,2 mm, Füllung 15 %, 3 Wandlinien, Brücken-Einstellungen des Slicers aktiv lassen
+• Alle Teile genau so drucken, wie sie in den Dateien liegen – die Ausrichtung ist druckfertig: Häuser, Kulisse, Wände und Rahmen flach mit der Schauseite oben, Baum, Stand und Figuren stehend, Laternen liegend
+• KEINE Stützen nötig – kein Teil hat freie Überhänge
+• Mehrfarbig (höchstens 4 Farben je Teil) mit AMS/MMU oder Werkzeugwechsler aus der 3MF; die Fenster (Farbteil B) bilden die ersten Schichten – dafür transluzentes Gelb oder Natur wählen, damit das Licht durchscheint
+• Nichts ist geteilt, alles passt auf ein Druckbett von 220 × 220 mm
+• Passt eine Steckverbindung zu fest oder zu locker, das Teil mit 0,1 mm Kantenkompensation des Slicers neu drucken
+• Druckzeit (Slicer-Schätzung bei 100 % Füllung): ca. 68 h je Maßstab – mit 15 % Füllung deutlich weniger
+
+--- English ---
+• Printer: FDM with 0.4 mm nozzle and a print bed of at least 220 × 220 mm; PLA or PETG
+• Layer height 0.16–0.2 mm, 15 % infill, 3 perimeters, keep the slicer's bridging settings enabled
+• Print every part exactly as oriented in the files – ready to print: houses, backdrop, walls and frame flat with the show side up, tree, stall and figures upright, lanterns lying down
+• NO supports needed – no part has free overhangs
+• Multicolour (at most 4 colours per part) with AMS/MMU or tool changer from the 3MF; the windows (colour part B) are the first layers – use translucent yellow or natural so the light shines through
+• Nothing is split, everything fits a 220 × 220 mm print bed
+• If a joint is too tight or too loose, reprint the part with 0.1 mm XY compensation in the slicer
+• Print time (slicer estimate at 100 % infill): approx. 68 h per scale – much less with 15 % infill
+
+TAGS
+BookNook,Buchstuetze,Weihnachten,Weihnachtsdeko,Weihnachtsmarkt,Bausatz,Modelleisenbahn,H0,Massstab143,Miniatur,Diorama,Fachwerk,Lichterkette,Buecherregal,Advent,Winterdorf,Christmas,3DDruck,Mehrfarbig,Geschenkidee
